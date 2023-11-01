@@ -8,8 +8,7 @@
 
 With just a simple click of the "Share" button, users can now generate a shareable link to their diagrams, paving the way for seamless integration and real-time collaboration across teams and platforms. Shared diagrams will be displayed as a visually appealing card on most platforms, or as a straightforward link, ensuring accessibility and ease of use for all team members.
 
-![image](https://github.com/ZenUml/web-sequence/assets/169417/2dbd009c-ad3f-471b-8025-bac9e088ef34)
-
+![image](https://github.com/ZenUml/web-sequence/assets/125171539/57827d60-8085-450d-a95f-e3b31c0edc5e)
 
 "At ZenUML, we are committed to enhancing user experience and boosting productivity through continuous innovation," said Carson, Senior UX expert at ZenUML. "This latest update is a testament to our dedication to providing tools that empower our users to collaborate more effectively and share their work with ease."
 
